@@ -1,0 +1,32 @@
+@baseUrl = http://localhost:3000
+
+### Ajouter une nouvelle recette
+POST {{baseUrl}}/recettes
+Content-Type: application/json
+
+{
+  "titre": "Tarte aux pommes",
+  "description": "Une délicieuse tarte dorée et croustillante.",
+  "temps_preparation": 30,
+  "difficulte": 1,
+  "budget": 2
+}
+
+### Récupérer toutes les recettes
+GET {{baseUrl}}/recettes
+
+### Modifier une recette
+PUT {{baseUrl}}/recettes/1
+Content-Type: application/json 
+
+{
+  "titre": "Tarte aux pommes améliorée",
+  "description": "Une délicieuse tarte aux pommes avec une touche de cannelle.",
+  "temps_preparation": 35,
+  "difficulte": 2,
+  "budget": 2
+}
+
+### Supprimer une recette
+DELETE {{baseUrl}}/recettes/1
+
